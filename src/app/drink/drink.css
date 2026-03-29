@@ -1,0 +1,71 @@
+.card-grid {
+  display: grid;
+  /* Skapar 6 kolumner som är lika stora */
+  grid-template-columns: repeat(6, 1fr); 
+  gap: 16px; /* Mellanrum mellan korten */
+  padding: 20px;
+}
+
+.card {
+  background-color: #f0f0f0; /* Ljusgrå färg */
+  border-radius: 12px;       /* Rundade hörn */
+  padding: 15px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Valfri mjuk skugga */
+  display: flex;
+  flex-direction: column;
+}
+
+.card.available {
+  background-color: #ceb;
+}
+
+.card-title {
+  margin-top: 0;
+  font-size: 1.1rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 8px;
+}
+
+.card-title.available {
+  border-bottom: 1px solid #9c8;
+}
+
+.ingredient-list {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  font-size: 0.9rem;
+}
+
+.ingredient-container {
+  background: #fbc;
+  border-radius: 6px;
+  margin: 4px;
+  padding-left: 6px;
+}
+
+.card.available .ingredient-container {
+  background-color: #9c8;
+}
+
+.ingredient-container.owned {
+  background: #ceb;
+}
+
+.garnish-li {
+  margin-top: 5px;
+  padding-top: 5px;
+  border-top: 1px solid #ccc;
+}
+
+.garnish-li.available {
+  border-top: 1px solid #9c8;
+}
+
+/* Responsivitet: Om skärmen är smal, visa färre kolumner */
+@media (max-width: 1200px) {
+  .card-grid { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 600px) {
+  .card-grid { grid-template-columns: 1fr; }
+}

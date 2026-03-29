@@ -1,0 +1,14 @@
+<main>
+    <div class="card-grid">
+        <div class="card" [class.available]="cocktail.allIngredientsOwned" *ngFor="let cocktail of displayCocktails$ | async">
+            <h3 class="card-title" [class.available]="cocktail.allIngredientsOwned">{{ cocktail.id }} | {{ cocktail.name }}</h3>
+            
+            <ul class="ingredient-list">
+                <li *ngFor="let ing of cocktail.ingredientsPopulated">
+                    <div class="ingredient-container" [class.owned]="ing.owned">{{ ing.name }}</div>
+                </li>
+            </ul>
+            <em class="garnish-li" [class.available]="cocktail.allIngredientsOwned" *ngIf="cocktail.garnish">Garnering: {{ cocktail.garnish }}</em>
+        </div>
+    </div>
+</main>

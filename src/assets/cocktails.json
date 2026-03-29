@@ -1,0 +1,1833 @@
+{
+  "cocktails": [
+    {
+      "id": 1,
+      "name": "20th Century",
+      "ingredients": [
+        26,
+        2,
+        93,
+        58,
+        141
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 2,
+      "name": "A La Louisiane",
+      "ingredients": [
+        41,
+        11,
+        87,
+        147,
+        16
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 3,
+      "name": "Adonis",
+      "ingredients": [
+        3,
+        11,
+        145
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 4,
+      "name": "Airmail",
+      "ingredients": [
+        34,
+        68,
+        128,
+        1
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 5,
+      "name": "Alaska",
+      "ingredients": [
+        37,
+        105,
+        145
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 6,
+      "name": "Amaretto Sour",
+      "ingredients": [
+        49,
+        79,
+        58,
+        141,
+        77
+      ],
+      "garnish": "Citronzest och eventuellt ett par stänk"
+    },
+    {
+      "id": 7,
+      "name": "American Trilogy",
+      "ingredients": [
+        20,
+        41,
+        151,
+        145
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 8,
+      "name": "Americano",
+      "ingredients": [
+        91,
+        11,
+        73
+      ],
+      "garnish": "Apelsinklyfta"
+    },
+    {
+      "id": 9,
+      "name": "Arctic Garden",
+      "ingredients": [
+        19,
+        3,
+        55,
+        72,
+        58
+      ],
+      "garnish": "Två frysta björnbär på en drinkpinne"
+    },
+    {
+      "id": 10,
+      "name": "Army & Navy",
+      "ingredients": [
+        37,
+        58,
+        72,
+        144
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 11,
+      "name": "Aviation",
+      "ingredients": [
+        26,
+        108,
+        116,
+        58,
+        141
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 12,
+      "name": "Bamboo",
+      "ingredients": [
+        14,
+        3,
+        144,
+        145,
+        141
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 13,
+      "name": "Bee's Knees",
+      "ingredients": [
+        26,
+        58,
+        128
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 14,
+      "name": "Bellini",
+      "ingredients": [
+        135,
+        110,
+        8
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 15,
+      "name": "Better & Better",
+      "ingredients": [
+        36,
+        31,
+        59
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 16,
+      "name": "Bijou",
+      "ingredients": [
+        26,
+        11,
+        104,
+        145
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 17,
+      "name": "Blinker",
+      "ingredients": [
+        41,
+        60,
+        125
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 18,
+      "name": "Bloody Mary",
+      "ingredients": [
+        49,
+        19,
+        58,
+        118,
+        74
+      ],
+      "garnish": "Selleri och oliv på en drinkpinne"
+    },
+    {
+      "id": 19,
+      "name": "Bobby Burns",
+      "ingredients": [
+        42,
+        11,
+        87
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 20,
+      "name": "Boulevardier",
+      "ingredients": [
+        21,
+        91,
+        11
+      ],
+      "garnish": "Apelsinklyfta"
+    },
+    {
+      "id": 21,
+      "name": "Bramble",
+      "ingredients": [
+        26,
+        58,
+        141,
+        89
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 22,
+      "name": "Brandy Alexander",
+      "ingredients": [
+        24,
+        92,
+        76
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 23,
+      "name": "Brooklyn",
+      "ingredients": [
+        41,
+        11,
+        83,
+        108
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 24,
+      "name": "Brooklynite",
+      "ingredients": [
+        32,
+        68,
+        128,
+        144
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 25,
+      "name": "Brown Derby",
+      "ingredients": [
+        21,
+        60,
+        128
+      ],
+      "garnish": "Grapefruktzest"
+    },
+    {
+      "id": 26,
+      "name": "Buck",
+      "ingredients": [
+        149,
+        141,
+        58,
+        64,
+        73
+      ],
+      "garnish": "Kanderad ingefära på en drinkpinne"
+    },
+    {
+      "id": 27,
+      "name": "Cafe au Pomme",
+      "ingredients": [
+        49,
+        65,
+        23,
+        107,
+        138,
+        16,
+        142
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 28,
+      "name": "Caipirinha",
+      "ingredients": [
+        22,
+        68,
+        141,
+        67
+      ],
+      "garnish": "Två limehjul"
+    },
+    {
+      "id": 29,
+      "name": "Cameron's Kick",
+      "ingredients": [
+        42,
+        29,
+        58,
+        72
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 30,
+      "name": "Chairman of the Board",
+      "ingredients": [
+        26,
+        113,
+        85,
+        133,
+        58
+      ],
+      "garnish": "Tunn morotsskiva"
+    },
+    {
+      "id": 31,
+      "name": "Champagne Cocktail",
+      "ingredients": [
+        24,
+        1,
+        78,
+        144
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 32,
+      "name": "Champs-Elysees",
+      "ingredients": [
+        24,
+        104,
+        58,
+        141,
+        144
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 33,
+      "name": "Clover Club",
+      "ingredients": [
+        26,
+        58,
+        127,
+        77
+      ],
+      "garnish": "Citronzest och två hallon på drinkpinne"
+    },
+    {
+      "id": 34,
+      "name": "Coco Monty",
+      "ingredients": [
+        123,
+        105,
+        81,
+        140
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 35,
+      "name": "Coffee Banana Hammock",
+      "ingredients": [
+        35,
+        86,
+        122,
+        72,
+        68
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 36,
+      "name": "Corpse Reviver no. 2",
+      "ingredients": [
+        26,
+        97,
+        2,
+        58,
+        141,
+        16
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 37,
+      "name": "Cosmopolitan",
+      "ingredients": [
+        49,
+        97,
+        68,
+        75
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 38,
+      "name": "Crescent Negroni",
+      "ingredients": [
+        26,
+        100,
+        91,
+        11,
+        60,
+        58,
+        141,
+        73
+      ],
+      "garnish": "Grapefruktklyfta"
+    },
+    {
+      "id": 39,
+      "name": "Crossover Fix",
+      "ingredients": [
+        26,
+        114,
+        88,
+        124,
+        68,
+        64
+      ],
+      "garnish": "Grapefruktklyfta och tre myntakvistar"
+    },
+    {
+      "id": 40,
+      "name": "Current Americano",
+      "ingredients": [
+        120,
+        11,
+        73
+      ],
+      "garnish": "Svartvinbärsblad"
+    },
+    {
+      "id": 41,
+      "name": "Daiquiri",
+      "ingredients": [
+        35,
+        68,
+        141
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 42,
+      "name": "Dark and Stormy",
+      "ingredients": [
+        27,
+        4
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 43,
+      "name": "Death in the Afternoon",
+      "ingredients": [
+        16,
+        141,
+        1
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 44,
+      "name": "Delicious Julep",
+      "ingredients": [
+        20,
+        110,
+        141,
+        70
+      ],
+      "garnish": "Tre myntakvistar och en persikoskiva"
+    },
+    {
+      "id": 45,
+      "name": "Delicious Sour",
+      "ingredients": [
+        20,
+        110,
+        58,
+        141,
+        77
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 46,
+      "name": "Diamondback",
+      "ingredients": [
+        41,
+        105,
+        20
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 47,
+      "name": "Dirty Martini",
+      "ingredients": [
+        26,
+        14,
+        71,
+        145
+      ],
+      "garnish": "Tre oliver på drinkpinne"
+    },
+    {
+      "id": 48,
+      "name": "Doctor Cocktail",
+      "ingredients": [
+        33,
+        111,
+        68,
+        141
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 49,
+      "name": "Donn's Daiquiri",
+      "ingredients": [
+        17,
+        84,
+        68,
+        124,
+        125,
+        117
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 50,
+      "name": "Dry Daiquiri",
+      "ingredients": [
+        35,
+        91,
+        68,
+        134
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 51,
+      "name": "Dry Martini",
+      "ingredients": [
+        26,
+        14,
+        145
+      ],
+      "garnish": "Tva oliver pa drinkpinne eller citronzest"
+    },
+    {
+      "id": 52,
+      "name": "El Diablo",
+      "ingredients": [
+        47,
+        115,
+        68,
+        141,
+        64,
+        73
+      ],
+      "garnish": "Kanderad ingefära på drinkpinne"
+    },
+    {
+      "id": 53,
+      "name": "El Presidente",
+      "ingredients": [
+        34,
+        13,
+        97,
+        125
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 54,
+      "name": "Espresso Martini",
+      "ingredients": [
+        49,
+        107,
+        122,
+        141
+      ],
+      "garnish": "Tre kaffebönor"
+    },
+    {
+      "id": 55,
+      "name": "Final Ward",
+      "ingredients": [
+        41,
+        104,
+        108,
+        58
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 56,
+      "name": "Five Points",
+      "ingredients": [
+        29,
+        82,
+        58,
+        128,
+        16
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 57,
+      "name": "Flip",
+      "ingredients": [
+        149,
+        141,
+        63
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 58,
+      "name": "French 75",
+      "ingredients": [
+        26,
+        58,
+        141,
+        1
+      ],
+      "garnish": "Körsbär"
+    },
+    {
+      "id": 59,
+      "name": "French Connection",
+      "ingredients": [
+        91,
+        54
+      ],
+      "garnish": "Apelsinklyfta"
+    },
+    {
+      "id": 60,
+      "name": "Gimlet",
+      "ingredients": [
+        26,
+        68,
+        141,
+        67
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 61,
+      "name": "Gin Fizz",
+      "ingredients": [
+        26,
+        58,
+        141,
+        77,
+        73
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 62,
+      "name": "Gitty Up",
+      "ingredients": [
+        47,
+        97,
+        68,
+        134,
+        121
+      ],
+      "garnish": "Kryddigt salt på kanten (se sidan 214)"
+    },
+    {
+      "id": 63,
+      "name": "Gold Rush",
+      "ingredients": [
+        21,
+        58,
+        128
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 64,
+      "name": "Golden Cadillac",
+      "ingredients": [
+        101,
+        93,
+        76
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 65,
+      "name": "Grande Gimlet",
+      "ingredients": [
+        26,
+        126,
+        7,
+        150
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 66,
+      "name": "Grapefruit Gin Fix",
+      "ingredients": [
+        26,
+        58,
+        141,
+        103,
+        53,
+        145
+      ],
+      "garnish": "Grapefruktklyfta"
+    },
+    {
+      "id": 67,
+      "name": "Grasshopper",
+      "ingredients": [
+        93,
+        94,
+        76
+      ],
+      "garnish": "Riven choklad"
+    },
+    {
+      "id": 68,
+      "name": "Greenpoint",
+      "ingredients": [
+        41,
+        105,
+        11,
+        145,
+        144
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 69,
+      "name": "Grown Up Grasshopper",
+      "ingredients": [
+        93,
+        90,
+        65,
+        76
+      ],
+      "garnish": "Färgglatt strössel"
+    },
+    {
+      "id": 70,
+      "name": "Hanky Panky",
+      "ingredients": [
+        26,
+        11,
+        99
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 71,
+      "name": "Harvard",
+      "ingredients": [
+        24,
+        11,
+        144
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 72,
+      "name": "Hemingway Daiquiri",
+      "ingredients": [
+        35,
+        108,
+        68,
+        60,
+        141
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 73,
+      "name": "Honeysuckle",
+      "ingredients": [
+        35,
+        68,
+        128
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 74,
+      "name": "Hotel Nacional",
+      "ingredients": [
+        35,
+        85,
+        52,
+        68,
+        141
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 75,
+      "name": "Hurricane",
+      "ingredients": [
+        35,
+        40,
+        31,
+        68,
+        134,
+        54,
+        125
+      ],
+      "garnish": "Apelsinklyfta och ett cocktailparasoll"
+    },
+    {
+      "id": 76,
+      "name": "Infante",
+      "ingredients": [
+        47,
+        68,
+        72
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 77,
+      "name": "Irish Coffee",
+      "ingredients": [
+        29,
+        129,
+        56,
+        69
+      ],
+      "garnish": "En krossad kaffeböna"
+    },
+    {
+      "id": 78,
+      "name": "Jack Rose",
+      "ingredients": [
+        20,
+        125,
+        68
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 79,
+      "name": "Jasmine",
+      "ingredients": [
+        26,
+        97,
+        91,
+        58,
+        141
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 80,
+      "name": "Jungle Bird",
+      "ingredients": [
+        40,
+        91,
+        52,
+        68,
+        141
+      ],
+      "garnish": "Ananasklyfta och körsbär på drinkpinne"
+    },
+    {
+      "id": 81,
+      "name": "King Cole",
+      "ingredients": [
+        41,
+        99,
+        141
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 82,
+      "name": "Knickerbocker",
+      "ingredients": [
+        34,
+        97,
+        68,
+        127
+      ],
+      "garnish": "Två hallon på drinkpinne"
+    },
+    {
+      "id": 83,
+      "name": "Last Word",
+      "ingredients": [
+        26,
+        108,
+        104,
+        68
+      ],
+      "garnish": "Smakprof"
+    },
+    {
+      "id": 84,
+      "name": "Little Italy",
+      "ingredients": [
+        41,
+        11,
+        98
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 85,
+      "name": "Mai Tai",
+      "ingredients": [
+        18,
+        33,
+        30,
+        97,
+        68,
+        72,
+        137
+      ],
+      "garnish": "Limeklyfta och tre myntakvistar"
+    },
+    {
+      "id": 86,
+      "name": "Maid",
+      "ingredients": [
+        149,
+        68,
+        141,
+        62,
+        70
+      ],
+      "garnish": "Tunn gurkskiva och tre myntakvistar"
+    },
+    {
+      "id": 87,
+      "name": "Manhattan",
+      "ingredients": [
+        41,
+        11,
+        144
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 88,
+      "name": "Margarita",
+      "ingredients": [
+        47,
+        97,
+        68,
+        51
+      ],
+      "garnish": "Salt pa glaskanten"
+    },
+    {
+      "id": 89,
+      "name": "Martinez",
+      "ingredients": [
+        26,
+        11,
+        108,
+        145
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 90,
+      "name": "Mauresque",
+      "ingredients": [
+        42,
+        109,
+        68,
+        136,
+        72
+      ],
+      "garnish": "Tre myntakvistar"
+    },
+    {
+      "id": 91,
+      "name": "Menton",
+      "ingredients": [
+        24,
+        2,
+        119,
+        142
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 92,
+      "name": "Mint Julep",
+      "ingredients": [
+        21,
+        141,
+        70
+      ],
+      "garnish": "Massvis med mynta"
+    },
+    {
+      "id": 93,
+      "name": "Mojito",
+      "ingredients": [
+        35,
+        68,
+        141,
+        70,
+        73
+      ],
+      "garnish": "Tre myntakvistar"
+    },
+    {
+      "id": 94,
+      "name": "Monte Carlo",
+      "ingredients": [
+        41,
+        87,
+        144
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 95,
+      "name": "Morning Glory Fizz",
+      "ingredients": [
+        42,
+        16,
+        58,
+        141,
+        77,
+        73
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 96,
+      "name": "Moscow Mule",
+      "ingredients": [
+        49,
+        68,
+        4,
+        144
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 97,
+      "name": "Mulata Daiquiri",
+      "ingredients": [
+        34,
+        92,
+        108,
+        68,
+        141
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 98,
+      "name": "Naked & Famous",
+      "ingredients": [
+        36,
+        84,
+        105,
+        68
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 99,
+      "name": "Negroni",
+      "ingredients": [
+        26,
+        91,
+        11
+      ],
+      "garnish": "Apelsinklyfta"
+    },
+    {
+      "id": 100,
+      "name": "Negroni Rosado",
+      "ingredients": [
+        36,
+        91,
+        10,
+        93
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 101,
+      "name": "Negroni Sbagliato",
+      "ingredients": [
+        91,
+        11,
+        8
+      ],
+      "garnish": "Apelsinklyfta"
+    },
+    {
+      "id": 102,
+      "name": "New York Sour",
+      "ingredients": [
+        21,
+        58,
+        141,
+        12
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 103,
+      "name": "Oaxaca Old Fashioned",
+      "ingredients": [
+        48,
+        36,
+        51,
+        144
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 104,
+      "name": "Old Cuban",
+      "ingredients": [
+        34,
+        68,
+        141,
+        70,
+        144,
+        1
+      ],
+      "garnish": "Ett myntablad"
+    },
+    {
+      "id": 105,
+      "name": "Old Fashioned",
+      "ingredients": [
+        21,
+        144,
+        141
+      ],
+      "garnish": "Apelsinzest och ett körsbär på drinkpinne"
+    },
+    {
+      "id": 106,
+      "name": "Old Pal",
+      "ingredients": [
+        41,
+        14,
+        91
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 107,
+      "name": "Painkiller",
+      "ingredients": [
+        39,
+        52,
+        54,
+        66
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 108,
+      "name": "Paloma",
+      "ingredients": [
+        47,
+        68,
+        61
+      ],
+      "garnish": "Salt på glaskanten och en grapefruktklyfta"
+    },
+    {
+      "id": 109,
+      "name": "Pan American Clipper",
+      "ingredients": [
+        20,
+        68,
+        141,
+        16
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 110,
+      "name": "Paper Plane",
+      "ingredients": [
+        21,
+        84,
+        82,
+        58
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 111,
+      "name": "Peach Blow Fizz",
+      "ingredients": [
+        26,
+        68,
+        58,
+        130,
+        76,
+        77,
+        73
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 112,
+      "name": "Pegu Club",
+      "ingredients": [
+        26,
+        68,
+        97,
+        141,
+        145,
+        144
+      ],
+      "garnish": "Limeklyfta"
+    },
+    {
+      "id": 113,
+      "name": "Pendennis",
+      "ingredients": [
+        26,
+        68,
+        85,
+        141,
+        147
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 114,
+      "name": "Penicillin",
+      "ingredients": [
+        43,
+        58,
+        128,
+        64,
+        45
+      ],
+      "garnish": "Kanderad ingefära på drinkpinne"
+    },
+    {
+      "id": 115,
+      "name": "Perfect Lady",
+      "ingredients": [
+        26,
+        110,
+        58,
+        141,
+        77
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 116,
+      "name": "Permanent Vacation",
+      "ingredients": [
+        36,
+        91,
+        102,
+        52,
+        132,
+        68,
+        139
+      ],
+      "garnish": "Cocktailparasall"
+    },
+    {
+      "id": 117,
+      "name": "Petit Som",
+      "ingredients": [
+        104,
+        28,
+        68,
+        131,
+        146
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 118,
+      "name": "Pina Colada",
+      "ingredients": [
+        35,
+        6,
+        66,
+        131,
+        68
+      ],
+      "garnish": "Mynta, ananasklyfta och körsbär på"
+    },
+    {
+      "id": 119,
+      "name": "Pina Verde",
+      "ingredients": [
+        104,
+        52,
+        131,
+        68
+      ],
+      "garnish": "Tre myntakvistar"
+    },
+    {
+      "id": 120,
+      "name": "Pink Lady",
+      "ingredients": [
+        26,
+        20,
+        58,
+        125,
+        77
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 121,
+      "name": "Pink Squirrel",
+      "ingredients": [
+        96,
+        93,
+        76
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 122,
+      "name": "Pisco Sour",
+      "ingredients": [
+        38,
+        58,
+        141,
+        77
+      ],
+      "garnish": "Citronzest och en droppe bitters"
+    },
+    {
+      "id": 123,
+      "name": "Polo Lounge Martini",
+      "ingredients": [
+        143,
+        2
+      ],
+      "garnish": "Ett salviablad"
+    },
+    {
+      "id": 124,
+      "name": "Portobello Martini",
+      "ingredients": [
+        29,
+        9,
+        92,
+        144
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 125,
+      "name": "Pretty Lies",
+      "ingredients": [
+        48,
+        80,
+        51,
+        65,
+        69
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 126,
+      "name": "Queen's Park Swizzle",
+      "ingredients": [
+        25,
+        68,
+        141,
+        70,
+        144
+      ],
+      "garnish": "Tre myntakvistar"
+    },
+    {
+      "id": 127,
+      "name": "Ramos Gin Fizz",
+      "ingredients": [
+        26,
+        141,
+        68,
+        58,
+        77,
+        76,
+        53,
+        73
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 128,
+      "name": "Rapscallion",
+      "ingredients": [
+        44,
+        9,
+        109
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 129,
+      "name": "Rattlesnake",
+      "ingredients": [
+        41,
+        58,
+        141,
+        16,
+        77
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 130,
+      "name": "Red Hook",
+      "ingredients": [
+        41,
+        112,
+        108,
+        144
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 131,
+      "name": "Remedio",
+      "ingredients": [
+        34,
+        68,
+        128,
+        64
+      ],
+      "garnish": "Tre myntakvistar"
+    },
+    {
+      "id": 132,
+      "name": "Remember the Maine",
+      "ingredients": [
+        41,
+        11,
+        106,
+        16,
+        145
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 133,
+      "name": "Revolver",
+      "ingredients": [
+        21,
+        107,
+        145
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 134,
+      "name": "Rickey",
+      "ingredients": [
+        149,
+        68,
+        73
+      ],
+      "garnish": "Två limehjul"
+    },
+    {
+      "id": 135,
+      "name": "Right Hand",
+      "ingredients": [
+        40,
+        91,
+        11,
+        146
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 136,
+      "name": "Rob Roy",
+      "ingredients": [
+        42,
+        11,
+        144,
+        147
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 137,
+      "name": "Rock'n'rye",
+      "ingredients": [
+        41,
+        137,
+        145,
+        144
+      ],
+      "garnish": "Apelsinzest"
+    },
+    {
+      "id": 138,
+      "name": "Sazerac",
+      "ingredients": [
+        41,
+        147,
+        144,
+        141,
+        16
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 139,
+      "name": "Scorpio",
+      "ingredients": [
+        24,
+        31,
+        87,
+        58,
+        72
+      ],
+      "garnish": "Riven muskot"
+    },
+    {
+      "id": 140,
+      "name": "Sidecar",
+      "ingredients": [
+        24,
+        97,
+        58,
+        141
+      ],
+      "garnish": "Socker på halva glaskanten och citronzest"
+    },
+    {
+      "id": 141,
+      "name": "Silver Fox",
+      "ingredients": [
+        26,
+        79,
+        72,
+        58,
+        77,
+        73
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 142,
+      "name": "Singapore Sling",
+      "ingredients": [
+        26,
+        106,
+        97,
+        87,
+        52,
+        68,
+        125,
+        73,
+        144
+      ],
+      "garnish": "Ananas och ett körsbär på drinkpinne"
+    },
+    {
+      "id": 143,
+      "name": "Sloe Gin Fizz",
+      "ingredients": [
+        46,
+        58,
+        141,
+        77,
+        73
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 144,
+      "name": "Smash",
+      "ingredients": [
+        149,
+        57,
+        141,
+        70
+      ],
+      "garnish": "Tre myntakvistar"
+    },
+    {
+      "id": 145,
+      "name": "Sorbonne",
+      "ingredients": [
+        24,
+        112,
+        106,
+        16
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 146,
+      "name": "Southside",
+      "ingredients": [
+        26,
+        68,
+        141,
+        70
+      ],
+      "garnish": "Ett myntablad"
+    },
+    {
+      "id": 147,
+      "name": "Spicy Margarita",
+      "ingredients": [
+        47,
+        97,
+        68,
+        51,
+        121
+      ],
+      "garnish": "Kryddigt salt på glaskanten (se sidan 214)"
+    },
+    {
+      "id": 148,
+      "name": "Spicy Pineapple Garibaldi",
+      "ingredients": [
+        91,
+        85,
+        139,
+        52
+      ],
+      "garnish": "Kryddigt salt på kanten (se sidan 214)"
+    },
+    {
+      "id": 149,
+      "name": "Stinger",
+      "ingredients": [
+        24,
+        95,
+        16
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 150,
+      "name": "Stone Fence",
+      "ingredients": [
+        21,
+        15,
+        144
+      ],
+      "garnish": "Äppelklyfta"
+    },
+    {
+      "id": 151,
+      "name": "Ti Punch",
+      "ingredients": [
+        18,
+        141,
+        67
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 152,
+      "name": "Tipperary",
+      "ingredients": [
+        29,
+        11,
+        104,
+        145
+      ],
+      "garnish": "Ett körsbär på drinkpinne"
+    },
+    {
+      "id": 153,
+      "name": "Tom Collins",
+      "ingredients": [
+        26,
+        58,
+        141,
+        73
+      ],
+      "garnish": "Citronklyfta och ett körsbär på drinkpinne"
+    },
+    {
+      "id": 154,
+      "name": "Tommy's Margarita",
+      "ingredients": [
+        48,
+        68,
+        51
+      ],
+      "garnish": "Salt på halva glaskanten"
+    },
+    {
+      "id": 155,
+      "name": "Turf Club",
+      "ingredients": [
+        26,
+        14,
+        108,
+        16,
+        145
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 156,
+      "name": "Tuxedo no. 1",
+      "ingredients": [
+        26,
+        14,
+        16
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 157,
+      "name": "Vesper",
+      "ingredients": [
+        26,
+        49,
+        5
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 158,
+      "name": "Vieja Plaza",
+      "ingredients": [
+        48,
+        36,
+        11,
+        87,
+        144,
+        148
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 159,
+      "name": "Vieux Carre",
+      "ingredients": [
+        41,
+        24,
+        11,
+        87,
+        144,
+        147
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 160,
+      "name": "Whiskey Sour",
+      "ingredients": [
+        21,
+        58,
+        141,
+        77
+      ],
+      "garnish": "Citronzest och en droppe bitter"
+    },
+    {
+      "id": 161,
+      "name": "Whisky Highball",
+      "ingredients": [
+        50,
+        73
+      ],
+      "garnish": "Ingen"
+    },
+    {
+      "id": 162,
+      "name": "White Lady",
+      "ingredients": [
+        26,
+        97,
+        58,
+        141,
+        77
+      ],
+      "garnish": "Citronzest"
+    },
+    {
+      "id": 163,
+      "name": "White Russian",
+      "ingredients": [
+        49,
+        107,
+        69
+      ],
+      "garnish": "Riven muskot"
+    }
+  ]
+}

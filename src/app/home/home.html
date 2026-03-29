@@ -1,0 +1,93 @@
+<style>
+  .home {
+    position: relative;
+    width: 100%;
+    min-height: 100%;
+    padding: 0px;
+    box-sizing: inherit;
+  }
+
+  .frame {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  .overlay button {
+    pointer-events: auto;
+    position: absolute;
+    top: 5px;
+    left: 5px;
+  }
+
+  .overlay .slider {
+    pointer-events: auto;
+    top: -8px;
+    left: 80px;
+  }
+
+  .overlay .sliderText {
+    position: absolute;
+    color: white;
+    top: -8px;
+    left: 220px;
+  }
+
+  .overlay .coordinates-container {
+    width: 100px;
+    height: 25px;
+    background-color: gray;
+    color: white;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-radius: 6px 0 0 0;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .center-vertical {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+  }
+</style>
+
+<main class="home">
+  <canvas 
+    #canvas 
+    class="frame"
+    (mousemove)="onMouseMove($event)"
+    (mousedown)="onMouseDown($event)"
+    (mouseup)="onMouseUp($event)">
+  </canvas>
+
+  <div class="overlay">
+    <button (click)="requestRenderFractal()">Render</button>
+
+    <mat-slider 
+      min="1" 
+      max="200" 
+      step="1" 
+      class="slider"> 
+      <input 
+        matSliderThumb 
+        [(ngModel)]="sliderValue"
+        (change)="onSliderChange($event)">
+    </mat-slider>
+    <p class="sliderText">{{ sliderValue }}</p>
+
+    <div class="coordinates-container center-vertical">
+      {{ displayCoordinates }}
+    </div>
+  </div>
+</main>

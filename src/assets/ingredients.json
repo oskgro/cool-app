@@ -1,0 +1,1252 @@
+{
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "Champagne",
+      "categories": [
+        "wine",
+        "sparkling wine"
+      ],
+      "exchangeWith": [8]
+    },
+    {
+      "id": 2,
+      "name": "Cocchi Americano",
+      "categories": [
+        "wine",
+        "fortified wine",
+        "vermouth"
+      ],
+      "exchangeWith": [5]
+    },
+    {
+      "id": 3,
+      "name": "Finosherry",
+      "categories": [
+        "wine",
+        "fortified wine"
+      ],
+      "exchangeWith": [7]
+    },
+    {
+      "id": 4,
+      "name": "Ginger beer",
+      "categories": [
+        "beer/cider"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 5,
+      "name": "Lillet Blanc",
+      "categories": [
+        "wine",
+        "fortified wine",
+        "vermouth"
+      ],
+      "exchangeWith": [2]
+    },
+    {
+      "id": 6,
+      "name": "Madeira",
+      "categories": [
+        "wine",
+        "fortified wine"
+      ],
+      "exchangeWith": [9]
+    },
+    {
+      "id": 7,
+      "name": "Manzanillasherry",
+      "categories": [
+        "wine",
+        "fortified wine"
+      ],
+      "exchangeWith": [3]
+    },
+    {
+      "id": 8,
+      "name": "Prosecco",
+      "categories": [
+        "wine",
+        "sparkling wine"
+      ],
+      "exchangeWith": [1]
+    },
+    {
+      "id": 9,
+      "name": "PX-sherry",
+      "categories": [
+        "wine",
+        "fortified wine"
+      ],
+      "exchangeWith": [6]
+    },
+    {
+      "id": 10,
+      "name": "Rosé vermouth",
+      "categories": [
+        "wine",
+        "fortified wine",
+        "vermouth"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 11,
+      "name": "Röd vermouth",
+      "categories": [
+        "wine",
+        "fortified wine",
+        "vermouth"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 12,
+      "name": "Rödvin",
+      "categories": [
+        "wine"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 13,
+      "name": "Söt vit vermouth",
+      "categories": [
+        "wine",
+        "fortified wine",
+        "vermouth"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 14,
+      "name": "Torr vermouth",
+      "categories": [
+        "wine",
+        "fortified wine",
+        "vermouth"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 15,
+      "name": "Torr äppelcider",
+      "categories": [
+        "beer/cider"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 16,
+      "name": "Absint",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 17,
+      "name": "Lagrad agricolerom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [25, 33, 34]
+    },
+    {
+      "id": 18,
+      "name": "Ljus agricolerom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [32, 35]
+    },
+    {
+      "id": 19,
+      "name": "Akvavit",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 20,
+      "name": "Applejack",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 21,
+      "name": "Bourbon",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 22,
+      "name": "Cachaça",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 23,
+      "name": "Calvados",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 24,
+      "name": "Cognac/Brandy",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 25,
+      "name": "Lagrad demerararom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [17, 33, 34]
+    },
+    {
+      "id": 26,
+      "name": "Gin",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 27,
+      "name": "Gosling's Black Seal rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [39, 40]
+    },
+    {
+      "id": 28,
+      "name": "Grappa",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 29,
+      "name": "Irländsk whisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [42, 43, 50]
+    },
+    {
+      "id": 30,
+      "name": "Jamaikansk overproof-rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 31,
+      "name": "Lagrad jamaikansk overproof-rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 32,
+      "name": "Jamaikansk rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [18, 35]
+    },
+    {
+      "id": 33,
+      "name": "Lagrad jamaikansk rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [17, 25, 34]
+    },
+    {
+      "id": 34,
+      "name": "Lagrad kubansk rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [17, 25, 33]
+    },
+    {
+      "id": 35,
+      "name": "Ljus kubansk rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [18, 32]
+    },
+    {
+      "id": 36,
+      "name": "Mezcal",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 37,
+      "name": "Navy strength-gin",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 38,
+      "name": "Pisco",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 39,
+      "name": "Pusser's Blue Label rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [27, 40]
+    },
+    {
+      "id": 40,
+      "name": "Mörk rom",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [27, 39]
+    },
+    {
+      "id": 41,
+      "name": "Rågwhisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 42,
+      "name": "Skotsk whisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [29, 43, 50]
+    },
+    {
+      "id": 43,
+      "name": "Blended skotsk whisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [29, 42, 50]
+    },
+    {
+      "id": 44,
+      "name": "Medelrökig skotsk whisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [45]
+    },
+    {
+      "id": 45,
+      "name": "Rökig skotsk whisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [44]
+    },
+    {
+      "id": 46,
+      "name": "Sloe gin",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 47,
+      "name": "Blancotequila",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 48,
+      "name": "Reposadotequila",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 49,
+      "name": "Vodka",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 50,
+      "name": "Whisky",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": [29, 42, 43]
+    },
+    {
+      "id": 149,
+      "name": "Bassprit",
+      "categories": [
+        "liquor"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 51,
+      "name": "Agavesirap",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 52,
+      "name": "Ananasjuice",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 53,
+      "name": "Apelsinblomvatten",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 54,
+      "name": "Apelsinjuice",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 55,
+      "name": "Björnbärspuré",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 56,
+      "name": "Bryggkaffe",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 57,
+      "name": "Citron",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 58,
+      "name": "Citronjuice",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [57]
+    },
+    {
+      "id": 59,
+      "name": "Golden Falernum",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 60,
+      "name": "Grapefruktjuice",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 61,
+      "name": "Grapefruktläsk",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 62,
+      "name": "Gurka",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 63,
+      "name": "Helt ägg",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [77]
+    },
+    {
+      "id": 64,
+      "name": "Ingefärsjuice",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 65,
+      "name": "Kallbryggt kaffe",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 66,
+      "name": "Kokosgrädde",
+      "categories": [
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 67,
+      "name": "Lime",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 68,
+      "name": "Limejuice",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [67]
+    },
+    {
+      "id": 69,
+      "name": "Lättvispad grädde",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [76]
+    },
+    {
+      "id": 70,
+      "name": "Myntablad",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 71,
+      "name": "Olivspad",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 72,
+      "name": "Orgeat",
+      "categories": [
+        "fooditem",
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 73,
+      "name": "Sodavatten",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 74,
+      "name": "Tomatjuice",
+      "categories": [
+        "fooditem",
+        "common",
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 75,
+      "name": "Tranbärsjuice",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 76,
+      "name": "Vispgrädde",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [69]
+    },
+    {
+      "id": 77,
+      "name": "Äggvita",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [63]
+    },
+    {
+      "id": 78,
+      "name": "Sockerbit",
+      "categories": [
+        "fooditem",
+        "common"
+      ],
+      "exchangeWith": [141]
+    },
+    {
+      "id": 79,
+      "name": "Amaretto",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 80,
+      "name": "Amaro Averna",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 81,
+      "name": "Amaro Montenegro",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 82,
+      "name": "Amaro Nonino",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 83,
+      "name": "Amer Picon",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 84,
+      "name": "Aperol",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 85,
+      "name": "Aprikoslikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 86,
+      "name": "Bananlikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 87,
+      "name": "Bénédictine",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 88,
+      "name": "Bergamottlikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 89,
+      "name": "Björnbärslikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 90,
+      "name": "Branca Menta",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 91,
+      "name": "Campari",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 92,
+      "name": "Mörk Crème de Cacao",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": [93]
+    },
+    {
+      "id": 93,
+      "name": "Vit Crème de Cacao",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": [92]
+    },
+    {
+      "id": 94,
+      "name": "Grön Crème de Menthe",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": [95]
+    },
+    {
+      "id": 95,
+      "name": "Vit Crème de Menthe",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": [94]
+    },
+    {
+      "id": 96,
+      "name": "Crème de Noyaux",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 97,
+      "name": "Curaçao/Apelsinlikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 98,
+      "name": "Cynar",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 99,
+      "name": "Fernet-Branca",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 100,
+      "name": "Fläderlikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 101,
+      "name": "Galliano L'Autentico",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 102,
+      "name": "Galliano Vanilla",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 103,
+      "name": "Grapefruktlikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 104,
+      "name": "Grön Chartreuse",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 105,
+      "name": "Gul Chartreuse",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 106,
+      "name": "Heering Cherry",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 107,
+      "name": "Kaffelikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 108,
+      "name": "Maraschinolikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 109,
+      "name": "Pastis",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 110,
+      "name": "Persikolikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 111,
+      "name": "Punsch",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 112,
+      "name": "Punt e Mes",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 113,
+      "name": "Strega",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 114,
+      "name": "Suze",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 115,
+      "name": "Svartvinbärslikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 116,
+      "name": "Viollikör",
+      "categories": [
+        "liqueur"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 117,
+      "name": "Angostura smaksatt med kanel",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 118,
+      "name": "Bloody Mary-kryddmix",
+      "categories": [
+        "prepared",
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 119,
+      "name": "Campari smaksatt med hallon",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 120,
+      "name": "Campari smaksatt med svarta vinbär",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 121,
+      "name": "Chilitinktur",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 122,
+      "name": "Espresso",
+      "categories": [
+        "prepared",
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 123,
+      "name": "Gin smaksatt med kokosolja",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 124,
+      "name": "Grapefruktcordial",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 125,
+      "name": "Grenadin",
+      "categories": [
+        "prepared",
+        "fooditem"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 126,
+      "name": "Grön chartreuse smaksatt med kokosolja",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 127,
+      "name": "Hallonlag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 128,
+      "name": "Honungslag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 129,
+      "name": "Irish coffee-lag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 130,
+      "name": "Jordgubbslag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 131,
+      "name": "Kokoslag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 132,
+      "name": "Mangolag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 133,
+      "name": "Morotslag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 134,
+      "name": "Passionsfruktslag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 135,
+      "name": "Persikopuré",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 136,
+      "name": "Päronjuice",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 137,
+      "name": "Rock candy",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 138,
+      "name": "Rock candy med äpple",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 139,
+      "name": "Saffranstinktur",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 140,
+      "name": "Saltlösning",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 141,
+      "name": "Sockerlag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 142,
+      "name": "Tonkatinktur",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 143,
+      "name": "Vodka smaksatt med brynt smör och salvia",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 144,
+      "name": "Angostura Bitter",
+      "categories": [
+        "bitter"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 145,
+      "name": "Apelsinbitter",
+      "categories": [
+        "bitter"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 146,
+      "name": "Chokladbitter",
+      "categories": [
+        "bitter"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 147,
+      "name": "Peychaud's Bitter",
+      "categories": [
+        "bitter"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 148,
+      "name": "Selleribitter",
+      "categories": [
+        "bitter"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 150,
+      "name": "Lime- och grapefruktcordial",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    },
+    {
+      "id": 151,
+      "name": "Mörk sockerlag",
+      "categories": [
+        "prepared"
+      ],
+      "exchangeWith": []
+    }
+  ]
+}
