@@ -1,3 +1,8 @@
+.header {
+  border-bottom: 1px solid #ccc;
+  padding: 10px;
+}
+
 .card-grid {
   display: grid;
   /* Skapar 6 kolumner som är lika stora */
@@ -41,15 +46,20 @@
   background: #fbc;
   border-radius: 6px;
   margin: 4px;
-  padding-left: 6px;
+  margin-bottom: 1px;
+  padding: 0px 6px 0px 6px;
 }
 
 .card.available .ingredient-container {
-  background-color: #9c8;
+  background-color: #ad9;
 }
 
 .ingredient-container.owned {
   background: #ceb;
+}
+
+.replacement {
+  padding-left: 12px;
 }
 
 .garnish-li {
@@ -60,6 +70,26 @@
 
 .garnish-li.available {
   border-top: 1px solid #9c8;
+}
+
+
+
+.ingredients-list {
+  padding: 20px; 
+}
+
+.ingredients {
+}
+
+.ingredients-list .ingredient-container {
+  background-color: #fbc;
+  width:fit-content;
+  display: inline-block;
+}
+
+.ingredients-list .ingredient-container.owned {
+  background-color: #ceb;
+  width:fit-content
 }
 
 /* Responsivitet: Om skärmen är smal, visa färre kolumner */

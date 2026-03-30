@@ -1,14 +1,44 @@
 <main>
-    <div class="card-grid">
+    <div class="header">
+        <!-- Flik-väljare -->
+        <div class="tab-buttons">
+            <button mat-button (click)="activeTab = 'cocktails'" [class.active]="activeTab === 'cocktails'">Cocktails</button>
+            <button mat-button (click)="activeTab = 'ingredients'" [class.active]="activeTab === 'ingredients'">Mina Ingredienser</button>
+        </div>
+
+        <!-- Visa bara sortering om vi är på cocktail-fliken -->
+        <button *ngIf="activeTab === 'cocktails'" mat-button [matMenuTriggerFor]="sortMenu">
+            Sortera på
+        </button>
+
+        <mat-menu #sortMenu="matMenu">
+            <button mat-menu-item (click)="selectSortMenu('sort_by_id')">Nummerordning</button>
+            <button mat-menu-item (click)="selectSortMenu('sort_by_available')">Drinkar du kan göra</button>
+        </mat-menu>
+    </div>
+
+    <!-- INNEHÅLL FLIK 1: COCKTAILS -->
+    <div class="card-grid" *ngIf="activeTab === 'cocktails'">
         <div class="card" [class.available]="cocktail.allIngredientsOwned" *ngFor="let cocktail of displayCocktails$ | async">
-            <h3 class="card-title" [class.available]="cocktail.allIngredientsOwned">{{ cocktail.id }} | {{ cocktail.name }}</h3>
-            
+            <h3 class="card-title">{{ cocktail.id }} | {{ cocktail.name }}</h3>
             <ul class="ingredient-list">
                 <li *ngFor="let ing of cocktail.ingredientsPopulated">
                     <div class="ingredient-container" [class.owned]="ing.owned">{{ ing.name }}</div>
+                    <em class="replacement" *ngIf="!ing.owned && ing.ownedReplacement">Byt mot: {{ ing.ownedReplacement }}</em>
                 </li>
             </ul>
             <em class="garnish-li" [class.available]="cocktail.allIngredientsOwned" *ngIf="cocktail.garnish">Garnering: {{ cocktail.garnish }}</em>
+        </div>
+    </div>
+
+    <!-- INNEHÅLL FLIK 2: NYTT CONTENT -->
+    <div class="ingredients-list" *ngIf="activeTab === 'ingredients'">
+        <h2>Mina Ingredienser</h2>
+        <div class="ingredients" *ngFor="let ding of displayIngredients$ | async">
+            <div class="ingredient-container" [class.owned]="ding.owned">
+                {{ ding.name }}
+            </div>
+            <em>{{ ding.categories }}</em>
         </div>
     </div>
 </main>
